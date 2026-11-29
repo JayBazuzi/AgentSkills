@@ -37,6 +37,7 @@ Put any real logic in the script, not in the CI configuration, so it can be run 
 - Run formatting and mdsnippets and commit
 - Release
 - Check markdown links:
+    When setting it up, run it 10 times to make sure it is stable.
     ```yaml
       - uses: lycheeverse/lychee-action@e7477775783ea5526144ba13e8db5eec57747ce8 # v2.9.0
         with:
