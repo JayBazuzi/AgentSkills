@@ -51,4 +51,4 @@ Put any real logic in the script, not in the CI configuration, so it can be run 
 
 - Problem: link check CI was failing due to flakiness, and it was unclear whether it was configured right.
 - Tried: running new link check CI 10 times.
-- Result: not yet known.
+- Result: 10 of 10 manual runs passed after tidying the token and runner config.
