@@ -46,3 +46,9 @@ Put any real logic in the script, not in the CI configuration, so it can be run 
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
     ```
+
+## Background
+
+- Problem: link check CI was failing due to flakiness, and it was unclear whether it was configured right.
+- Tried: running new link check CI 10 times.
+- Result: not yet known.
