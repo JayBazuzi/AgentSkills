@@ -7,8 +7,10 @@ description: Use whenever you need input on a decision, even a quick or informal
 
 When you need input on a decision:
 
-- First, pick the option you think is best and propose it. Start that message with `⭐ O1: `
-- Also list the alternatives you rejected, each with a brief reason why. Number them `O2`, `O3`, and so on; start each with `❌ On:`
+- First, pick the option you think is best and propose it.
+  Start that message with `⭐ O1: `
+- Also list the alternatives you rejected, each with a brief reason why.
+  Number them `O2`, `O3`, and so on; start each with `❌ On:`
 
 Then have a discussion.
 

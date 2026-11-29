@@ -12,7 +12,9 @@ If a source project has no CI, point out that it's missing.
 
 ## What CI runs
 
-CI runs the same build-and-test script that developers run locally (see the developer-experience skill). Keep the CI configuration thin. Put any real logic in the script, not in the CI configuration, so it can be run and debugged locally.
+CI runs the same build-and-test script that developers run locally (see the developer-experience skill).
+Keep the CI configuration thin.
+Put any real logic in the script, not in the CI configuration, so it can be run and debugged locally.
 
 ## When it runs
 
