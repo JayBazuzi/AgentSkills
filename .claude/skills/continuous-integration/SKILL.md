@@ -41,6 +41,8 @@ Put any real logic in the script, not in the CI configuration, so it can be run 
     ```yaml
       - uses: lycheeverse/lychee-action@e7477775783ea5526144ba13e8db5eec57747ce8 # v2.9.0
         with:
-          args: --no-progress --root-dir "${{ github.workspace }}" --include-fragments '**/*.md'
+          args: --no-progress --root-dir "${{ github.workspace }}" --include-fragments --hidden '**/*.md'
           fail: true
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
     ```
