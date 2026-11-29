@@ -5,7 +5,7 @@ on:
   pull_request:
   workflow_dispatch:
   schedule:
-    - cron: '21 11 * * *' # Nightly, off-peak
+    - cron: '21 11 * * 0' # Weekly, off-peak
 
 jobs:
   link-check:
