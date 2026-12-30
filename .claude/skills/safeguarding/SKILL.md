@@ -5,39 +5,34 @@ description: Use after fixing any surprise, such as a bug, a broken build, a fai
 
 # Safeguarding
 
-Fixing a problem removes one instance.
-Safeguarding makes the whole kind of problem less likely.
+Fixing a problem removes one instance; **Safeguarding** makes the whole kind of problem less likely or less impactful or less expensive.
+
+Each safeguarding produces a *small* improvement. A repeat of an earlier surprise gets its own safeguarding, with another small improvement.
 
 ## When
 
-After every surprise: a behavior nobody expected, a bug, a broken build, a failed deployment, a claim in the docs that turns out to be wrong.
+After every bug or production issue or near miss.
 
-Fix the immediate problem first.
-Then safeguard, before moving on to other non-urgent work.
-Always suggest it; skipping it is a valid choice.
-
-A repeat of an earlier surprise gets its own safeguarding.
+1. Fix the immediate problem first.
+1. Then safeguard, before moving on to other non-urgent work.
+1. Always suggest it; skipping it is a valid choice.
 
 ## Process
 
 1. Describe the surprise in a sentence or two.
 1. Ask what let it happen, why it wasn't noticed sooner, and what made it hard to fix.
-   Look for conditions in the code, tools, and process, not for someone to blame.
-1. List a few candidate safeguards, each small.
-1. Choose one.
-1. Make it now, and check that it works, for example by showing that a new check fails on the original problem.
-   If it takes too long to do now, record it where to-do items are tracked, with who will do it.
-1. Name the surprise in the commit message, or wherever the change is recorded.
+   Look for conditions in the code, tools, and processes, not for a person or agent to blame. 
+1. Brainstorm a lot of candidate safeguards, each small.
+1. Choose 1-3 safeguards that seem most viable. If it takes longer than expected, either pick a tiny slice to do instead or drop it for now.
 
-Spend about 10 minutes choosing, and about an hour at most making the change.
-For a serious problem, do several small safeguards, one after another.
+The whole process should take between a few minutes and an hour, scaled to the impact (severity) of the issue.
 
 ## A good safeguard
 
 - Aims at partial improvement, around 15% less likely, rather than complete prevention.
 - Addresses the kind of problem, not only the instance.
-- Makes success easier.
-- Works without anyone having to remember it.
+- Makes success easier, or failure detection easier, or failure recovery easier, or impact smaller.
+- Works without anyone having to remember it. Our system, tools, and processes should work well for junior engineers and small agent models.
 
 Prefer, in this order:
 
@@ -45,7 +40,7 @@ Prefer, in this order:
 1. Automate a check or a step.
 1. Write it down where it will be read at the moment it matters, such as a checklist or an agent's instructions.
 
-"Be more careful" and teaching people to avoid a construct are not safeguards.
+Saying "be more careful" is not a safeguard.
 
 ## Examples
 
@@ -60,9 +55,3 @@ A bug came from comparing case-insensitive identifiers as plain strings.
 | Give every string identifier its own type at once      | No: too big             |
 | Remind developers about case sensitivity               | No: relies on memory    |
 
-## Background
-
-- Problem: fixing a bug leaves in place whatever let it happen.
-- Tried: adding this skill, combining [RiktigRefactor's hardening notes](https://github.com/RiktigRefactor/RiktigRefactor.Spec/blob/main/hardening.md#safeguarding-after-each-surprise), [Llewellyn Falco's step-by-step guide](https://llewellynfalco.blogspot.com/2018/12/safeguarding-step-by-step-guide.html), and [Jay Bazuzi's definition](https://jay.bazuzi.com/Safeguarding/).
-  The process is written without saying who carries it out, so it works for an agent, a person, or both.
-- Result: not yet known.
